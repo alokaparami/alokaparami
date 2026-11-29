@@ -18,6 +18,7 @@
 - **Data Loading:** `CDC (Change Data Capture)` · `Incremental Loading` · `Full Load` · `Upserts`
 - **Reliability:** `Data Quality & Validation`
 
+---
 ### 🛠️ Tools & Technologies
 
 - **Languages:** `Python` · `SQL`
