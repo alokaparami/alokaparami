@@ -1,9 +1,9 @@
 ### Hello, I'm Parami 👋 Data Engineer
 
-🔭 I build end-to-end pipelines and analytics-ready datasets
-👀 I'm open to Data Engineering opportunities and collaborations
-🤘 You can find my data engineering projects on my profile
-📫 Reach me: [paramialoka7@gmail.com](mailto:paramialoka7@gmail.com) | [LinkedIn](https://www.linkedin.com/in/parami-aloka-b7839526a)
+I build end-to-end pipelines and analytics-ready datasets. I'm open to Data Engineering opportunities and collaborations.
+You can find my data engineering projects on my profile
+
+- 📫 Reach me: [paramialoka7@gmail.com](mailto:paramialoka7@gmail.com) | [LinkedIn](https://www.linkedin.com/in/parami-aloka-b7839526a)
 
 ---
 ### 🚀 Currently Working On
