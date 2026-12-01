@@ -8,8 +8,7 @@ You can find my data engineering projects on my profile
 ---
 ### 🚀 Currently Working On
 
-- **Agentic AI project:**  Data Agent having multiple subagents such as SQL Analyst, ETL Analyst, Router Agent using  most in-demand tech stack for Agentic AI such as Langchain, LangGraph, Pydantic, ReAct Agent Architecture and more...
----
+- **AI Agent project:**  Data Agent having multiple subagents such as SQL Analyst, ETL Analyst, Router Agent Langchain, LangGrap...
 
 ### 🧾 Concepts I work with
 
